@@ -147,7 +147,7 @@
                     <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop" alt="Software Empresarial">
                 </div>
 
-                                               <div class="bento-card" data-aos="fade-up" data-aos-delay="200">
+                                <div class="bento-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="card-content">
                         <h3>Inteligencia Artificial</h3>
                         <p>Modelos de IA para automatizar tareas, analizar datos predictivos y mejorar decisiones.</p>
@@ -184,13 +184,12 @@
     <section id="tecnologias" class="section bg-darker">
         <div class="container text-center">
             <h2 class="section-title" data-aos="fade-up">Construido con las mejores tecnologías</h2>
-                        <div class="tech-stack" data-aos="fade-up" data-aos-delay="100">
-                <!-- Usamos Font Awesome para un look más limpio -->
-                <i class="fa-brands fa-python" title="Python"></i>
-                <i class="fa-brands fa-react" title="React"></i>
-                <i class="fa-brands fa-node-js" title="Node.js"></i>
-                <i class="fa-solid fa-database" title="PostgreSQL"></i>
-                <i class="fa-brands fa-aws" title="AWS"></i>
+            <div class="tech-stack" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS">
             </div>
         </div>
     </section>
@@ -208,6 +207,33 @@
                 <li><i class="fa-solid fa-shield-halved"></i> Seguridad de Nivel Empresarial</li>
                 <li><i class="fa-solid fa-headset"></i> Soporte y Mantenimiento Continuo</li>
             </ul>
+        </div>
+    </section>
+    
+        <!-- ==========================================
+         SECCIÓN: CLIENTES
+         ========================================== -->
+    <section id="clientes" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Nuestros Clientes</h2>
+            <p class="text-center" style="margin-bottom: 40px; color: var(--texto-gris);" data-aos="fade-up">
+                Empresas que ya están transformando su futuro con nosotros. <br>Haz clic en tu logo para acceder a tu portal privado.
+            </p>
+            
+            <div class="clients-grid" data-aos="fade-up" data-aos-delay="100">
+                <!-- Cliente 1 -->
+                <a href="{{ url_for('login') }}" class="client-logo" title="Acceder al proyecto de Cliente 1">
+                    <img src="https://via.placeholder.com/150x80/111827/00E5FF?text=Cliente+1" alt="Cliente 1">
+                </a>
+                <!-- Cliente 2 -->
+                <a href="{{ url_for('login') }}" class="client-logo" title="Acceder al proyecto de Cliente 2">
+                    <img src="https://via.placeholder.com/150x80/111827/00E5FF?text=Cliente+2" alt="Cliente 2">
+                </a>
+                <!-- Cliente 3 -->
+                <a href="{{ url_for('login') }}" class="client-logo" title="Acceder al proyecto de Cliente 3">
+                    <img src="https://via.placeholder.com/150x80/111827/00E5FF?text=Cliente+3" alt="Cliente 3">
+                </a>
+            </div>
         </div>
     </section>
 
@@ -247,10 +273,10 @@
             </form>
 
             <!-- Iconos de redes sociales (Opcional) -->
-                        <div class="social-links" data-aos="fade-up" data-aos-delay="200">
+            <div class="social-links" data-aos="fade-up" data-aos-delay="200">
                 <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                 <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="#" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
             </div>
         </div>
     </section>
